@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Iulia 👋
 
-<!--
-**iuliagatea/iuliagatea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Software Engineer** specializing in backend development with 5+ years of experience building reliable, scalable web applications.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I'm a Backend developer with a strong focus on **Ruby on Rails**, building and maintaining efficient, reusable, production-grade code
+- 🌐 I design and implement **RESTful APIs** for seamless front-end integration
+- 🎨 I also work with **React.js** on the frontend side
+- ☁️ Hands-on experience with **AWS** services: CloudWatch, S3, Lambda, and Workspaces
+- 📈 Constantly upskilling — completed hands-on projects in **Java/Spring Boot**, and **Python/FastAPI**, **PHP/Laravel** 
+- ✅ Strong believer in code quality through automated testing (**RSpec**, **Cypress**) and CI/CD practices
+
+## 🛠️ Core Skills
+
+| Category | Technologies |
+|---|---|
+| **Languages** | Ruby, Python, Java, PHP, C#, Visual Basic |
+| **Frameworks** | Rails, FastAPI, Spring Boot, Laravel, React.js |
+| **Databases** | MySQL, MS SQL Server |
+| **Testing** | RSpec, Cypress |
+| **Cloud & DevOps** | AWS (CloudWatch, S3, Lambda, Workspaces), CI/CD |
+| **Version Control** | Git, GitHub, GitLab |
+
+## 📫 Let's Connect
+
+Open to discussing backend engineering, full-stack projects, or new opportunities!
